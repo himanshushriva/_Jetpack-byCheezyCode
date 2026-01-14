@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="GradleMigrationSettings" migrationVersion="1" />
+  <component name="GradleSettings">
+    <option name="linkedExternalProjectsSettings">
+      <GradleProjectSettings>
+        <option name="testRunner" value="CHOOSE_PER_TEST" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="gradleJvm" value="#GRADLE_LOCAL_JAVA_HOME" />
+        <option name="modules">
+          <set>
+            <option value="$PROJECT_DIR$" />
+            <option value="$PROJECT_DIR$/app" />
+            <option value="$PROJECT_DIR$/databinding" />
+            <option value="$PROJECT_DIR$/diffutilwithlistadapter" />
+            <option value="$PROJECT_DIR$/lifecycleobservers" />
+            <option value="$PROJECT_DIR$/livedata" />
+            <option value="$PROJECT_DIR$/mvvm_demo" />
+            <option value="$PROJECT_DIR$/quotesapp" />
+            <option value="$PROJECT_DIR$/randomquote" />
+            <option value="$PROJECT_DIR$/retrofitexample" />
+            <option value="$PROJECT_DIR$/roomdatabase" />
+            <option value="$PROJECT_DIR$/viewmodel" />
+          </set>
+        </option>
+      </GradleProjectSettings>
+    </option>
+  </component>
+</project>
